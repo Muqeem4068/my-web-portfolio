@@ -1,245 +1,794 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Muqeem Ahmed | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    body {
-      margin: 0;
-      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-      background: linear-gradient(to bottom, #f8fafc, #f1f5f9);
-      color: #334155;
-    }
+<title>Muqeem Ahmed | Full Stack Developer Portfolio</title>
 
-    header {
-      background: linear-gradient(135deg, #0284c7, #0d9488);
-      padding: 80px 20px;
-      text-align: center;
-      color: #ffffff;
-    }
+<style>
 
-    header h1 {
-      margin: 0;
-      font-size: 44px;
-      font-weight: 700;
-      letter-spacing: -0.5px;
-    }
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
 
-    header p {
-      font-size: 18px;
-      margin-top: 10px;
-      color: #e2e8f0;
-    }
+body{
+font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+background:linear-gradient(to bottom,#f8fafc,#f1f5f9);
+color:#334155;
+line-height:1.6;
+}
 
-    section {
-      max-width: 900px;
-      margin: auto;
-      padding: 30px 20px;
-    }
+/* Navigation */
 
-    h2 {
-      color: #0f172a;
-      margin-bottom: 5px;
-      font-size: 24px;
-      border-bottom: 2px solid #e2e8f0;
-      padding-bottom: 8px;
-    }
+nav{
+position:sticky;
+top:0;
+z-index:999;
+background:#ffffff;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
 
-    .card {
-      background: #ffffff;
-      padding: 24px;
-      margin-top: 15px;
-      border-radius: 12px;
-      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
-      border: 1px solid #e2e8f0;
-    }
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+flex-wrap:wrap;
+}
 
-    .project-title, .exp-title {
-      font-size: 18px;
-      font-weight: 600;
-      color: #0369a1;
-      margin: 0 0 8px 0;
-    }
+nav li{
+margin:0 10px;
+}
 
-    .subtitle {
-      font-size: 14px;
-      color: #64748b;
-      margin-bottom: 12px;
-      font-weight: 500;
-    }
+nav a{
+display:block;
+padding:18px 10px;
+text-decoration:none;
+color:#334155;
+font-weight:600;
+transition:.3s;
+}
 
-    ul {
-      line-height: 1.7;
-      padding-left: 20px;
-      margin: 0;
-    }
+nav a:hover{
+color:#0284c7;
+}
 
-    li {
-      margin-bottom: 6px;
-    }
+/* Hero */
 
-    .skills span {
-      display: inline-block;
-      background-color: #f0fdfa;
-      color: #0d9488;
-      padding: 6px 12px;
-      border-radius: 8px;
-      margin: 4px;
-      font-size: 14px;
-      font-weight: 500;
-      border: 1px solid #ccfbf1;
-    }
+header{
+background:linear-gradient(135deg,#0284c7,#0d9488);
+padding:70px 20px;
+text-align:center;
+color:white;
+}
 
-    a {
-      color: #0284c7;
-      text-decoration: none;
-      font-weight: 500;
-    }
+.profile-img{
 
-    a:hover {
-      text-decoration: underline;
-    }
+width:170px;
+height:170px;
+margin:auto;
+margin-bottom:25px;
 
-    footer {
-      text-align: center;
-      padding: 25px;
-      background: #1e293b;
-      color: #94a3b8;
-      margin-top: 60px;
-      font-size: 14px;
-    }
-  </style>
+border-radius:50%;
+
+border:5px solid white;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+background:white;
+}
+
+.profile-img img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+header h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.role{
+font-size:24px;
+font-weight:600;
+margin-bottom:10px;
+}
+
+.tagline{
+
+font-size:18px;
+
+color:#dbeafe;
+
+max-width:800px;
+
+margin:auto;
+}
+
+.hero-buttons{
+margin-top:35px;
+}
+
+.hero-buttons a{
+
+display:inline-block;
+
+padding:12px 24px;
+
+margin:8px;
+
+background:white;
+
+color:#0284c7;
+
+text-decoration:none;
+
+border-radius:8px;
+
+font-weight:bold;
+
+transition:.3s;
+}
+
+.hero-buttons a:hover{
+
+transform:translateY(-3px);
+
+background:#e0f2fe;
+}
+
+/* Sections */
+
+section{
+max-width:950px;
+margin:auto;
+padding:40px 20px;
+}
+
+h2{
+font-size:28px;
+margin-bottom:15px;
+color:#0f172a;
+border-bottom:2px solid #e2e8f0;
+padding-bottom:10px;
+}
+
+.card{
+
+background:white;
+
+padding:25px;
+
+margin-top:20px;
+
+border-radius:12px;
+
+border:1px solid #e2e8f0;
+
+box-shadow:0 4px 10px rgba(0,0,0,.05);
+
+transition:.3s;
+}
+
+.card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 12px 25px rgba(0,0,0,.08);
+}
+
+.project-title,
+.exp-title{
+
+font-size:20px;
+
+font-weight:700;
+
+color:#0369a1;
+
+margin-bottom:8px;
+}
+
+.subtitle{
+
+font-size:15px;
+
+color:#64748b;
+
+margin-bottom:15px;
+}
+
+ul{
+
+padding-left:22px;
+}
+
+li{
+
+margin-bottom:8px;
+}
+
+.skills{
+
+display:flex;
+
+flex-wrap:wrap;
+}
+
+.skills span{
+
+display:inline-block;
+
+background:#ecfeff;
+
+color:#0f766e;
+
+padding:8px 14px;
+
+margin:6px;
+
+border-radius:25px;
+
+font-size:14px;
+
+font-weight:600;
+
+border:1px solid #ccfbf1;
+
+transition:.3s;
+}
+
+.skills span:hover{
+
+background:#0d9488;
+
+color:white;
+}
+
+.button{
+
+display:inline-block;
+
+margin-top:18px;
+
+margin-right:12px;
+
+padding:10px 18px;
+
+background:#0284c7;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:8px;
+
+font-size:14px;
+
+font-weight:bold;
+}
+
+.button:hover{
+
+background:#0369a1;
+}
+
+footer{
+
+margin-top:70px;
+
+background:#1e293b;
+
+color:#cbd5e1;
+
+padding:25px;
+
+text-align:center;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:36px;
+}
+
+.role{
+font-size:20px;
+}
+
+.tagline{
+font-size:16px;
+}
+
+nav ul{
+justify-content:center;
+}
+
+}
+
+</style>
 </head>
+
 <body>
 
-  <header>
-    <h1>Muqeem Ahmed</h1>
-    <p>Full Stack Developer (MERN Stack) & DevOps Enthusiast</p>
-  </header>
+<nav>
 
-  <section>
-    <h2>About Me</h2>
-    <div class="card">
-      <p style="margin: 0; line-height: 1.6;">
-        I am an Information Technology student at Air University, Islamabad, with hands-on experience in full-stack web development and DevOps foundations. I focus on building clean, practical applications that connect functional user interfaces with smart backend services, automations, and databases.
-      </p>
-    </div>
-  </section>
+<ul>
 
-  <section>
-    <h2>Technical Skills</h2>
-    <div class="card skills">
-      <span>JavaScript (ES6+)</span>
-      <span>Python</span>
-      <span>C++</span>
-      <span>HTML5 & CSS3</span>
-      <span>React.js</span>
-      <span>Node.js & Express.js</span>
-      <span>MongoDB</span>
-      <span>MySQL</span>
-      <span>Git & GitHub</span>
-      <span>CI/CD Pipelines</span>
-      <span>Docker</span>
-      <span>AWS EC2</span>
-    </div>
-  </section>
+<li><a href="#about">About</a></li>
 
-  <section>
-    <h2>Projects</h2>
-    
-    <div class="card">
-      <p class="project-title">AI Mental Health Companion</p>
-      <div class="subtitle">React.js, FastAPI, Hugging Face Transformers, MongoDB</div>
-      <ul>
-        <li>Developed a full-stack web application designed for private emotional support and daily journaling.</li>
-        <li>Built a responsive frontend interface with interactive UI elements and animated trend tracking charts.</li>
-        <li>Integrated a Python backend engine running natural language processing pipelines for deep emotion analysis.</li>
-      </ul>
-    </div>
+<li><a href="#skills">Skills</a></li>
 
-    <div class="card">
-      <p class="project-title">CI/CD Pipeline Automation</p>
-      <div class="subtitle">GitHub Actions, Docker, Nginx, AWS EC2</div>
-      <ul>
-        <li>Designed a continuous integration and deployment workflow to automate software build and release steps.</li>
-        <li>Packaged a web application container using Docker and published images to the container registry.</li>
-        <li>Configured automated deployment scripts running on cloud infrastructure to lower manual release effort.</li>
-      </ul>
-    </div>
+<li><a href="#projects">Projects</a></li>
 
-    <div class="card">
-      <p class="project-title">Responsive MERN Web Application</p>
-      <div class="subtitle">MongoDB, Express.js, React.js, Node.js</div>
-      <ul>
-        <li>Built a mobile-first web system ensuring structured layout presentation across devices.</li>
-        <li>Created API routing logic to securely manage operational data states between frontend screens and databases.</li>
-      </ul>
-    </div>
-  </section>
+<li><a href="#experience">Experience</a></li>
 
-  <section>
-    <h2>Work Experience</h2>
-    
-    <div class="card">
-      <p class="exp-title">Social Media Manager</p>
-      <div class="subtitle">The Citizens Foundation, Islamabad | 2024</div>
-      <ul>
-        <li>Organized outreach digital media campaigns focused on basic education awareness.</li>
-        <li>Earned an official appreciation certificate for boosting community interaction metrics.</li>
-      </ul>
-    </div>
+<li><a href="#education">Education</a></li>
 
-    <div class="card">
-      <p class="exp-title">Leadership Intern</p>
-      <div class="subtitle">Erudite Coaching Centre | 2023</div>
-      <ul>
-        <li>Helped students gather necessary university preparation materials and admissions resources.</li>
-        <li>Developed clear team synchronization and professional task assignment strategies.</li>
-      </ul>
-    </div>
-  </section>
+<li><a href="#certifications">Certifications</a></li>
 
-  <section>
-    <h2>Education</h2>
-    <div class="card">
-      <p style="margin: 0 0 4px 0; font-weight: 600;">BS in Information Technology (BSIT)</p>
-      <p style="margin: 0 0 4px 0; color: #475569;">Air University, Islamabad</p>
-      <p style="margin: 0; font-size: 14px; color: #64748b;">Expected Graduation: Jan 2027</p>
-    </div>
-    <div class="card">
-      <p style="margin: 0 0 4px 0; font-weight: 600;">Intermediate Education</p>
-      <p style="margin: 0 0 4px 0; color: #475569;">Govt. Degree College Kamber</p>
-      <p style="margin: 0; font-size: 14px; color: #64748b;">Completed: 2021</p>
-    </div>
-  </section>
+<li><a href="#contact">Contact</a></li>
 
-  <section>
-    <h2>Certifications</h2>
-    <div class="card">
-      <ul style="padding-left: 20px;">
-        <li>Google AI Essentials — Coursera (2026)</li>
-        <li>Aspire Leaders Program Alumni (2025)</li>
-        <li>AI-Integrated Leaders Program Alumni (2025)</li>
-      </ul>
-    </div>
-  </section>
+</ul>
 
-  <section>
-    <h2>Contact Information</h2>
-    <div class="card">
-      <p style="margin: 0 0 8px 0;"><strong>Email:</strong> <a href="mailto:muqeem.abbasi4068@gmail.com">muqeem.abbasi4068@gmail.com</a></p>
-      <p style="margin: 0 0 8px 0;"><strong>Phone:</strong> +92 325-2597275</p>
-      <p style="margin: 0 0 8px 0;"><strong>GitHub:</strong> <a href="https://github.com/Muqeem4068" target="_blank">github.com/Muqeem4068</a></p>
-      <p style="margin: 0 0 8px 0;"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/muqeem-ahmed-3353b3247/" target="_blank">linkedin.com/in/muqeem-ahmed-3353b3247</a></p>
-      <p style="margin: 0;"><strong>Location:</strong> Islamabad, Pakistan</p>
-    </div>
-  </section>
+</nav>
 
-  <footer>
-    © 2026 Muqeem Ahmed | Software Engineering Portfolio
-  </footer>
+<header>
 
-</body>
-</html> 
+<div class="profile-img">
+
+<!-- Replace profile.jpg with your own image -->
+
+<img src="profile.jpg" alt="Muqeem Ahmed">
+
+</div>
+
+<h1>Muqeem Ahmed</h1>
+
+<p class="role">
+Full Stack Development Intern @ DevSphere
+</p>
+
+<p class="tagline">
+
+BSIT Student at Air University • MERN Stack Developer • DevOps Enthusiast • Passionate about AI, Cloud Technologies, and Building Scalable Web Applications
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="https://github.com/Muqeem4068" target="_blank">GitHub</a>
+
+<a href="https://www.linkedin.com/in/muqeem-ahmed-3353b3247/" target="_blank">LinkedIn</a>
+
+<a href="Muqeem_Ahmed_Resume.pdf" target="_blank">Resume</a>
+
+</div>
+
+</header> 
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+<p>
+
+I am a BSIT student at Air University, Islamabad, with a strong passion for Full Stack Development, DevOps, and Artificial Intelligence. I enjoy designing modern web applications that combine intuitive user experiences with efficient backend systems.
+
+</p>
+
+<br>
+
+<p>
+
+Currently, I am working as a <strong>Full Stack Development Intern at DevSphere</strong>, where I continue strengthening my knowledge of frontend and backend technologies, API integration, databases, version control, and software engineering best practices.
+
+</p>
+
+<br>
+
+<p>
+
+I believe in continuous learning and enjoy turning ideas into practical software solutions. My long-term goal is to build impactful technology products that solve real-world problems and contribute to the global software industry.
+
+</p>
+
+</div>
+
+</section> 
+
+<section id="skills">
+
+<h2>Technical Skills</h2>
+
+<div class="card">
+
+<h3>Frontend</h3>
+
+<div class="skills">
+
+<span>HTML5</span>
+
+<span>CSS3</span>
+
+<span>JavaScript</span>
+
+<span>React.js</span>
+
+<span>Responsive Design</span>
+
+</div>
+
+<br>
+
+<h3>Backend</h3>
+
+<div class="skills">
+
+<span>Node.js</span>
+
+<span>Express.js</span>
+
+<span>REST APIs</span>
+
+</div>
+
+<br>
+
+<h3>Database</h3>
+
+<div class="skills">
+
+<span>MongoDB</span>
+
+<span>MySQL</span>
+
+</div>
+
+<br>
+
+<h3>Programming</h3>
+
+<div class="skills">
+
+<span>Python</span>
+
+<span>C++</span>
+
+</div>
+
+<br>
+
+<h3>Tools & DevOps</h3>
+
+<div class="skills">
+
+<span>Git</span>
+
+<span>GitHub</span>
+
+<span>CI/CD</span>
+
+<span>Docker</span>
+
+<span>AWS EC2</span>
+
+</div>
+
+</div>
+
+</section> 
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="card">
+
+<p class="project-title">
+
+AI Mental Health Companion
+
+</p>
+
+<div class="subtitle">
+
+React.js • FastAPI • MongoDB • Hugging Face
+
+</div>
+
+<ul>
+
+<li>Built an AI-powered web application for emotional support and daily journaling.</li>
+
+<li>Integrated Natural Language Processing for emotion analysis.</li>
+
+<li>Designed a responsive interface with interactive dashboards.</li>
+
+</ul>
+
+<a href="https://github.com/Muqeem4068" class="button" target="_blank">
+
+GitHub
+
+</a>
+
+</div>
+
+<div class="card">
+
+<p class="project-title">
+
+CI/CD Pipeline Automation
+
+</p>
+
+<div class="subtitle">
+
+GitHub Actions • Docker • AWS EC2
+
+</div>
+
+<ul>
+
+<li>Designed an automated CI/CD workflow.</li>
+
+<li>Containerized applications using Docker.</li>
+
+<li>Automated deployment to cloud infrastructure.</li>
+
+</ul>
+
+<a href="https://github.com/Muqeem4068" class="button" target="_blank">
+
+GitHub
+
+</a>
+
+</div>
+
+<div class="card">
+
+<p class="project-title">
+
+Responsive MERN Web Application
+
+</p>
+
+<div class="subtitle">
+
+MongoDB • Express.js • React.js • Node.js
+
+</div>
+
+<ul>
+
+<li>Developed a mobile-first responsive web application.</li>
+
+<li>Created RESTful APIs for frontend-backend communication.</li>
+
+<li>Implemented CRUD operations with MongoDB.</li>
+
+</ul>
+
+<a href="https://github.com/Muqeem4068" class="button" target="_blank">
+
+GitHub
+
+</a>
+
+</div>
+
+</section> 
+
+<section id="experience">
+
+<h2>Experience</h2>
+
+<div class="card">
+
+<p class="exp-title">Full Stack Development Intern</p>
+
+<div class="subtitle">
+DevSphere | June 2026 – August 2026
+</div>
+
+<ul>
+<li>Working on modern full-stack web development projects using frontend and backend technologies.</li>
+<li>Learning API integration, databases, GitHub workflows, and software engineering best practices.</li>
+<li>Building responsive applications while improving problem-solving and collaboration skills.</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<p class="exp-title">Social Media Manager</p>
+
+<div class="subtitle">
+The Citizens Foundation | 2024
+</div>
+
+<ul>
+<li>Planned and managed educational awareness campaigns across social media platforms.</li>
+<li>Received an appreciation certificate for supporting community engagement initiatives.</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<p class="exp-title">Leadership Intern</p>
+
+<div class="subtitle">
+Erudite Coaching Centre | 2023
+</div>
+
+<ul>
+<li>Guided students regarding university admissions and educational resources.</li>
+<li>Strengthened leadership, teamwork, communication, and organizational skills.</li>
+</ul>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="card">
+
+<h3>Bachelor of Science in Information Technology (BSIT)</h3>
+
+<p><strong>Air University, Islamabad</strong></p>
+
+<p>September 2023 – January 2027 (Expected)</p>
+
+<p>
+Relevant Coursework:
+Data Structures, Object-Oriented Programming, Database Systems,
+Web Development, Software Engineering
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Intermediate Education</h3>
+
+<p><strong>Govt. Degree College Kamber</strong></p>
+
+<p>Completed: 2021</p>
+
+</div>
+
+</section>
+
+<section id="certifications">
+
+<h2>Certifications</h2>
+
+<div class="card">
+
+<ul>
+
+<li>Google AI Essentials — Coursera (2026)</li>
+
+<li>Stanford University — Code in Place (Ongoing)</li>
+
+<li>Aspire Leaders Program Alumni (2025)</li>
+
+<li>AI-Integrated Leaders Program Alumni (2025)</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card">
+
+<p>
+<strong>Email:</strong>
+<a href="mailto:muqeem.abbasi4068@gmail.com">
+muqeem.abbasi4068@gmail.com
+</a>
+</p>
+
+<br>
+
+<p>
+<strong>Phone:</strong>
++92 325-2597275
+</p>
+
+<br>
+
+<p>
+
+<strong>GitHub:</strong>
+
+<a href="https://github.com/Muqeem4068" target="_blank">
+
+github.com/Muqeem4068
+
+</a>
+
+</p>
+
+<br>
+
+<p>
+
+<strong>LinkedIn:</strong>
+
+<a href="https://www.linkedin.com/in/muqeem-ahmed-3353b3247/" target="_blank">
+
+linkedin.com/in/muqeem-ahmed-3353b3247
+
+</a>
+
+</p>
+
+<br>
+
+<p>
+
+<strong>Portfolio:</strong>
+
+<a href="https://muqeem4068.github.io/my-web-portfolio/" target="_blank">
+
+Live Portfolio
+
+</a>
+
+</p>
+
+<br>
+
+<p>
+
+<strong>Location:</strong>
+
+Islamabad, Pakistan
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Muqeem Ahmed
+
+</p>
+
+<p>
+
+Designed & Developed using HTML & CSS
+
+</p>
+
+<p>
+
+Full Stack Development Portfolio
+
+</p>
+
+</footer> 
