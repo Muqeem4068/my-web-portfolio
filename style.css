@@ -1,0 +1,519 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+background:linear-gradient(to bottom,#f8fafc,#f1f5f9);
+color:#334155;
+line-height:1.6;
+}
+
+/* Navigation */
+
+nav{
+position:sticky;
+top:0;
+z-index:999;
+background:#ffffff;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav li{
+margin:0 10px;
+}
+
+nav a{
+display:block;
+padding:18px 10px;
+text-decoration:none;
+color:#334155;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#0284c7;
+}
+
+/* Hero */
+
+header{
+background:linear-gradient(135deg,#0284c7,#0d9488);
+padding:70px 20px;
+text-align:center;
+color:white;
+}
+
+.profile-img{
+
+width:170px;
+height:170px;
+margin:auto;
+margin-bottom:25px;
+
+border-radius:50%;
+
+border:5px solid white;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+background:white;
+}
+
+.profile-img img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+header h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.role{
+font-size:24px;
+font-weight:600;
+margin-bottom:10px;
+}
+
+.tagline{
+
+font-size:18px;
+
+color:#dbeafe;
+
+max-width:800px;
+
+margin:auto;
+}
+
+.hero-buttons{
+margin-top:35px;
+}
+
+.hero-buttons a{
+
+display:inline-block;
+
+padding:12px 24px;
+
+margin:8px;
+
+background:white;
+
+color:#0284c7;
+
+text-decoration:none;
+
+border-radius:8px;
+
+font-weight:bold;
+
+transition:.3s;
+}
+
+.hero-buttons a:hover{
+
+transform:translateY(-3px);
+
+background:#e0f2fe;
+}
+
+/* Sections */
+
+section{
+max-width:950px;
+margin:auto;
+padding:40px 20px;
+}
+
+h2{
+font-size:28px;
+margin-bottom:15px;
+color:#0f172a;
+border-bottom:2px solid #e2e8f0;
+padding-bottom:10px;
+}
+
+.card{
+
+background:white;
+
+padding:25px;
+
+margin-top:20px;
+
+border-radius:12px;
+
+border:1px solid #e2e8f0;
+
+box-shadow:0 4px 10px rgba(0,0,0,.05);
+
+transition:.3s;
+}
+
+.card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 12px 25px rgba(0,0,0,.08);
+}
+
+.project-title,
+.exp-title{
+
+font-size:20px;
+
+font-weight:700;
+
+color:#0369a1;
+
+margin-bottom:8px;
+}
+
+.subtitle{
+
+font-size:15px;
+
+color:#64748b;
+
+margin-bottom:15px;
+}
+
+ul{
+
+padding-left:22px;
+}
+
+li{
+
+margin-bottom:8px;
+}
+
+.skills{
+
+display:flex;
+
+flex-wrap:wrap;
+}
+
+.skills span{
+
+display:inline-block;
+
+background:#ecfeff;
+
+color:#0f766e;
+
+padding:8px 14px;
+
+margin:6px;
+
+border-radius:25px;
+
+font-size:14px;
+
+font-weight:600;
+
+border:1px solid #ccfbf1;
+
+transition:.3s;
+}
+
+.skills span:hover{
+
+background:#0d9488;
+
+color:white;
+}
+
+.button{
+
+display:inline-block;
+
+margin-top:18px;
+
+margin-right:12px;
+
+padding:10px 18px;
+
+background:#0284c7;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:8px;
+
+font-size:14px;
+
+font-weight:bold;
+}
+
+.button:hover{
+
+background:#0369a1;
+}
+
+footer{
+
+margin-top:70px;
+
+background:#1e293b;
+
+color:#cbd5e1;
+
+padding:25px;
+
+text-align:center;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:36px;
+}
+
+.role{
+font-size:20px;
+}
+
+.tagline{
+font-size:16px;
+}
+
+nav ul{
+justify-content:center;
+}
+
+}
+
+#typingText{
+
+    display:inline-block;
+
+    border-right:3px solid white;
+
+    padding-right:6px;
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    animation:blink .8s infinite;
+
+}
+
+@keyframes blink{
+
+    50%{
+
+        border-color:transparent;
+
+    }
+
+}
+
+/* ===================================
+   DARK MODE
+=================================== */
+
+body.dark{
+    background:#0f172a;
+    color:#ffffff;
+    transition:0.4s;
+}
+
+body.dark .card{
+    background:#1e293b;
+    color:#ffffff;
+    border:1px solid #334155;
+}
+
+body.dark h2{
+    color:#ffffff;
+}
+
+body.dark footer{
+    background:#020617;
+}
+
+body.dark a{
+    color:#38bdf8;
+}
+
+/* ===================================
+   DARK MODE BUTTON
+=================================== */
+
+#themeToggle{
+    margin-top:20px;
+    padding:12px 24px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#ffffff;
+    color:#0f172a;
+    font-weight:600;
+    font-size:16px;
+    transition:.3s;
+}
+
+#themeToggle:hover{
+    transform:scale(1.05);
+} 
+
+/* ===========================
+   Header Dark Mode
+=========================== */
+
+body.dark header{
+
+    background:linear-gradient(135deg,#020617,#1e293b);
+
+}
+
+body.dark .role{
+
+    color:#38bdf8;
+
+}
+
+body.dark .tagline{
+
+    color:#cbd5e1;
+
+} 
+body.dark section{
+
+    background:#0f172a;
+
+} 
+/* ===================================
+   Live Date & Time
+=================================== */
+
+#liveDateTime{
+
+    margin-top:20px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    color:#f8fafc;
+
+    letter-spacing:.5px;
+
+}
+
+body.dark #liveDateTime{
+
+    color:#38bdf8;
+
+} 
+
+/* ===========================
+   Contact Form
+=========================== */
+
+form{
+
+    margin-top:30px;
+
+}
+
+form input,
+form textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    border-radius:8px;
+
+    border:1px solid #cbd5e1;
+
+    font-size:16px;
+
+    box-sizing:border-box;
+
+}
+
+form textarea{
+
+    resize:vertical;
+
+}
+
+#sendBtn{
+
+    background:#0284c7;
+
+    color:white;
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+#sendBtn:hover{
+
+    background:#0369a1;
+
+}
+
+#formMessage{
+
+    margin-top:20px;
+
+    font-weight:bold;
+
+}
+
+/* Dark Mode */
+
+body.dark form input,
+body.dark form textarea{
+
+    background:#334155;
+
+    color:white;
+
+    border:1px solid #475569;
+
+}
+
+body.dark #sendBtn{
+
+    background:#38bdf8;
+
+    color:#0f172a;
+
+} 

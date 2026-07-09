@@ -5,314 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Muqeem Ahmed | Full Stack Developer Portfolio</title>
+<link rel="stylesheet" href="style.css"> 
 
-<style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-scroll-behavior:smooth;
-}
-
-body{
-font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
-background:linear-gradient(to bottom,#f8fafc,#f1f5f9);
-color:#334155;
-line-height:1.6;
-}
-
-/* Navigation */
-
-nav{
-position:sticky;
-top:0;
-z-index:999;
-background:#ffffff;
-box-shadow:0 2px 10px rgba(0,0,0,.08);
-}
-
-nav ul{
-display:flex;
-justify-content:center;
-list-style:none;
-flex-wrap:wrap;
-}
-
-nav li{
-margin:0 10px;
-}
-
-nav a{
-display:block;
-padding:18px 10px;
-text-decoration:none;
-color:#334155;
-font-weight:600;
-transition:.3s;
-}
-
-nav a:hover{
-color:#0284c7;
-}
-
-/* Hero */
-
-header{
-background:linear-gradient(135deg,#0284c7,#0d9488);
-padding:70px 20px;
-text-align:center;
-color:white;
-}
-
-.profile-img{
-
-width:170px;
-height:170px;
-margin:auto;
-margin-bottom:25px;
-
-border-radius:50%;
-
-border:5px solid white;
-
-overflow:hidden;
-
-box-shadow:0 10px 25px rgba(0,0,0,.25);
-
-background:white;
-}
-
-.profile-img img{
-width:100%;
-height:100%;
-object-fit:cover;
-}
-
-header h1{
-font-size:48px;
-margin-bottom:10px;
-}
-
-.role{
-font-size:24px;
-font-weight:600;
-margin-bottom:10px;
-}
-
-.tagline{
-
-font-size:18px;
-
-color:#dbeafe;
-
-max-width:800px;
-
-margin:auto;
-}
-
-.hero-buttons{
-margin-top:35px;
-}
-
-.hero-buttons a{
-
-display:inline-block;
-
-padding:12px 24px;
-
-margin:8px;
-
-background:white;
-
-color:#0284c7;
-
-text-decoration:none;
-
-border-radius:8px;
-
-font-weight:bold;
-
-transition:.3s;
-}
-
-.hero-buttons a:hover{
-
-transform:translateY(-3px);
-
-background:#e0f2fe;
-}
-
-/* Sections */
-
-section{
-max-width:950px;
-margin:auto;
-padding:40px 20px;
-}
-
-h2{
-font-size:28px;
-margin-bottom:15px;
-color:#0f172a;
-border-bottom:2px solid #e2e8f0;
-padding-bottom:10px;
-}
-
-.card{
-
-background:white;
-
-padding:25px;
-
-margin-top:20px;
-
-border-radius:12px;
-
-border:1px solid #e2e8f0;
-
-box-shadow:0 4px 10px rgba(0,0,0,.05);
-
-transition:.3s;
-}
-
-.card:hover{
-
-transform:translateY(-5px);
-
-box-shadow:0 12px 25px rgba(0,0,0,.08);
-}
-
-.project-title,
-.exp-title{
-
-font-size:20px;
-
-font-weight:700;
-
-color:#0369a1;
-
-margin-bottom:8px;
-}
-
-.subtitle{
-
-font-size:15px;
-
-color:#64748b;
-
-margin-bottom:15px;
-}
-
-ul{
-
-padding-left:22px;
-}
-
-li{
-
-margin-bottom:8px;
-}
-
-.skills{
-
-display:flex;
-
-flex-wrap:wrap;
-}
-
-.skills span{
-
-display:inline-block;
-
-background:#ecfeff;
-
-color:#0f766e;
-
-padding:8px 14px;
-
-margin:6px;
-
-border-radius:25px;
-
-font-size:14px;
-
-font-weight:600;
-
-border:1px solid #ccfbf1;
-
-transition:.3s;
-}
-
-.skills span:hover{
-
-background:#0d9488;
-
-color:white;
-}
-
-.button{
-
-display:inline-block;
-
-margin-top:18px;
-
-margin-right:12px;
-
-padding:10px 18px;
-
-background:#0284c7;
-
-color:white;
-
-text-decoration:none;
-
-border-radius:8px;
-
-font-size:14px;
-
-font-weight:bold;
-}
-
-.button:hover{
-
-background:#0369a1;
-}
-
-footer{
-
-margin-top:70px;
-
-background:#1e293b;
-
-color:#cbd5e1;
-
-padding:25px;
-
-text-align:center;
-}
-
-@media(max-width:768px){
-
-header h1{
-font-size:36px;
-}
-
-.role{
-font-size:20px;
-}
-
-.tagline{
-font-size:16px;
-}
-
-nav ul{
-justify-content:center;
-}
-
-}
-
-</style>
 </head>
 
 <body>
@@ -351,15 +45,19 @@ justify-content:center;
 
 <h1>Muqeem Ahmed</h1>
 
-<p class="role">
-Full Stack Development Intern @ DevSphere
-</p>
+<p class="role" id="typingText">
+    Full Stack Development Intern @ DevSphere
+</p> 
 
 <p class="tagline">
 
 BSIT Student at Air University • MERN Stack Developer • DevOps Enthusiast • Passionate about AI, Cloud Technologies, and Building Scalable Web Applications
 
 </p>
+
+<button id="themeToggle">🌙Dark Mode</button> 
+
+<div id="liveDateTime"></div> 
 
 <div class="hero-buttons">
 
@@ -769,6 +467,52 @@ Islamabad, Pakistan
 
 </div>
 
+<hr style="margin:40px 0;">
+
+<h3>Send Me a Message</h3>
+
+<form id="contactForm">
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Your Name"
+    >
+
+    <br><br>
+
+    <input
+        type="email"
+        id="email"
+        placeholder="Your Email"
+    >
+
+    <br><br>
+
+    <input
+        type="text"
+        id="subject"
+        placeholder="Subject"
+    >
+
+    <br><br>
+
+    <textarea
+        id="message"
+        rows="6"
+        placeholder="Write your message..."
+    ></textarea>
+
+    <br><br>
+
+    <button type="submit" id="sendBtn">
+        Send Message
+    </button>
+
+</form>
+
+<p id="formMessage"></p> 
+
 </section>
 
 <footer>
@@ -784,11 +528,10 @@ Islamabad, Pakistan
 Designed & Developed using HTML & CSS
 
 </p>
-
 <p>
 
 Full Stack Development Portfolio
 
 </p>
-
 </footer> 
+<script src="script.js"></script>
