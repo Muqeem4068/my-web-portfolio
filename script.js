@@ -26,59 +26,21 @@ themeButton.addEventListener("click", function () {
 
 const typingText = document.getElementById("typingText");
 
-const roles = [
-    "Full Stack Development Intern @ DevSphere",
-    "MERN Stack Developer",
-    "DevOps Enthusiast",
-    "AI-Assisted Developer"
-];
+const headline = "Aspiring AI/ML Engineer";
 
-let roleIndex = 0;
 let charIndex = 0;
-let deleting = false;
 
 function typeEffect() {
 
-    const currentRole = roles[roleIndex];
+    typingText.textContent = headline.substring(0, charIndex);
 
-    if (!deleting) {
+    charIndex++;
 
-        typingText.textContent = currentRole.substring(0, charIndex);
+    if (charIndex <= headline.length) {
 
-        charIndex++;
-
-        if (charIndex > currentRole.length) {
-
-            deleting = true;
-
-            setTimeout(typeEffect, 1200);
-
-            return;
-        }
-
-    } else {
-
-        typingText.textContent = currentRole.substring(0, charIndex);
-
-        charIndex--;
-
-        if (charIndex < 0) {
-
-            deleting = false;
-
-            roleIndex++;
-
-            if (roleIndex >= roles.length) {
-
-                roleIndex = 0;
-
-            }
-
-        }
+        setTimeout(typeEffect, 80);
 
     }
-
-    setTimeout(typeEffect, deleting ? 40 : 80);
 
 }
 
@@ -169,9 +131,15 @@ contactForm.addEventListener("submit", function (event) {
         return;
     } 
 
-    formMessage.style.color = "green";
-    formMessage.textContent = "Message submitted successfully!";
+    const mailto = "mailto:muqeem.abbasi4068@gmail.com"
+        + "?subject=" + encodeURIComponent(userSubject)
+        + "&body=" + encodeURIComponent(
+            "Name: " + userName + "\nEmail: " + userEmail + "\n\n" + userMessage
+        );
 
-    contactForm.reset();
+    formMessage.style.color = "#d97706";
+    formMessage.textContent = "Your email app should open with this message. This website does not send or store it. If the app does not open, email muqeem.abbasi4068@gmail.com directly.";
+
+    window.location.href = mailto;
 
 }); 
